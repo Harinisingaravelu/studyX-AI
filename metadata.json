@@ -1,0 +1,6 @@
+{
+  "name": "StudyX AI",
+  "description": "Student Performance Prediction and Academic Risk Analysis System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
